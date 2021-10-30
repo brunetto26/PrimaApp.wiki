@@ -1,15 +1,1 @@
-= Distributori =
-
-I distributori sono i rivenditori Fulcri. Ogni utente è associato ad un distributore.
-
-
-
-I distributori sono inseriti in raggruppamenti (es. Studiofarma/Farma3Tec/Fulcri etc....)
-
-
-
-Per assegnare o per modificare l'assegnazione di un distributore ad un raggruppamento di distributori entrare nella scheda distributori nel backoffice.
-
-
-
-Per creare un nuovo raggruppamento di distributori occorre contattare lo sviluppo
+eeee
